@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulseboard – Datenschutz</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #fcfcfb; --fg: #1b1b1a; --muted: #5f5e5a; --line: #e2e1dc; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #161615; --fg: #efeee9; --muted: #a9a89f; --line: #2e2e2b; } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 16px; }
+    h1 { font-size: 30px; margin: 0 0 8px; }
+    h2 { font-size: 19px; margin-top: 28px; }
+    p.meta { color: var(--muted); margin-top: 0; }
+    a { color: inherit; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Datenschutzerklärung</h1>
+  <p class="meta">Pulseboard · Stand: 3. Dezember 2026</p>
+
+  <h2>1. Wer ist verantwortlich?</h2>
+  <p>Pulseboard ist ein privates, nicht kommerzielles Projekt einer Einzelperson. Kontakt:
+     <a href="https://github.com/alex992623">github.com/alex992623</a>.</p>
+
+  <h2>2. Wessen Daten werden verarbeitet?</h2>
+  <p>Ausschließlich die eigenen Daten des Betreibers. Pulseboard wird nicht für Dritte angeboten; andere Personen
+     können sich nicht anmelden.</p>
+
+  <h2>3. Welche Daten werden verarbeitet?</h2>
+  <p>Über die Google Health API mit ausschließlich lesenden Berechtigungen:</p>
+  <ul>
+    <li>Vitalwerte und Messwerte (Herzfrequenz, Ruhepuls, Herzfrequenzvariabilität, Atemfrequenz,
+        Hauttemperatur-Abweichung, Sauerstoffsättigung, VO₂max-Schätzung)</li>
+    <li>Schlaf (Dauer, Zeiten, Schlafphasen)</li>
+    <li>Aktivität (Schritte, Trainingseinheiten)</li>
+  </ul>
+  <p>Zusätzlich speichert Pulseboard Angaben, die der Betreiber selbst einträgt (z. B. ein abendliches
+     Tagebuch zu Stress, Befinden und Training).</p>
+
+  <h2>4. Wozu?</h2>
+  <p>Nur zur Anzeige und Auswertung für den Betreiber selbst: Erholung, Belastung, Schlafbedarf,
+     Trainingsempfehlung und Trends. Es findet keine Werbung, kein Profiling für Dritte und kein Verkauf von Daten statt.</p>
+
+  <h2>5. Wo werden die Daten gespeichert?</h2>
+  <p>Ausschließlich lokal auf einem privaten Rechner im Heimnetz des Betreibers (inklusive lokaler Sicherungskopien).
+     Es gibt keinen Cloud-Server von Pulseboard. Verbindungen bestehen nur zu Google
+     (<code>oauth2.googleapis.com</code>, <code>health.googleapis.com</code>), um die Daten abzurufen.</p>
+
+  <h2>6. Weitergabe</h2>
+  <p>Daten werden an niemanden weitergegeben. Die über die Google-APIs erhaltenen Daten werden gemäß der
+     <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>
+     verwendet, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+
+  <h2>7. Speicherdauer und Löschung</h2>
+  <p>Die Daten bleiben gespeichert, bis der Betreiber sie löscht. Der Zugriff kann jederzeit unter
+     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen werden;
+     danach ruft Pulseboard keine Daten mehr ab.</p>
+
+  <h2>8. Rechte</h2>
+  <p>Da ausschließlich eigene Daten verarbeitet werden, übt der Betreiber Auskunft, Berichtigung und Löschung
+     unmittelbar selbst aus. Bei Fragen: Kontakt siehe Abschnitt 1.</p>
+
+  <footer><a href="index.html">Startseite</a></footer>
+</main>
+</body>
+</html>

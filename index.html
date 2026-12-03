@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulseboard</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #fcfcfb; --fg: #1b1b1a; --muted: #5f5e5a; --line: #e2e1dc; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #161615; --fg: #efeee9; --muted: #a9a89f; --line: #2e2e2b; } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 16px; }
+    h1 { font-size: 32px; margin: 0 0 8px; }
+    p.lead { color: var(--muted); font-size: 18px; margin-top: 0; }
+    h2 { font-size: 20px; margin-top: 32px; }
+    a { color: inherit; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Pulseboard</h1>
+  <p class="lead">Ein privates, selbst gehostetes Dashboard für Erholung, Belastung und Schlaf – auf Basis der Daten einer Pixel Watch.</p>
+
+  <h2>Was ist Pulseboard?</h2>
+  <p>Pulseboard ist ein persönliches, nicht kommerzielles Projekt. Es läuft auf einem eigenen Rechner im Heimnetz
+     (Raspberry Pi) und liest über die Google Health API die eigenen Gesundheits- und Fitnessdaten des Betreibers:
+     Ruhepuls, Herzfrequenzvariabilität, Atemfrequenz, Hauttemperatur, Sauerstoffsättigung, Schlaf, Schritte und Trainings.</p>
+  <p>Daraus berechnet es nachvollziehbare Kennzahlen wie Erholung, Belastung, Schlafbedarf und eine
+     Trainingsempfehlung. Pulseboard wird ausschließlich vom Betreiber selbst genutzt; es ist kein öffentlich
+     angebotener Dienst und es gibt keine Registrierung für Dritte.</p>
+
+  <h2>Datenzugriff</h2>
+  <p>Pulseboard fordert ausschließlich <strong>lesenden</strong> Zugriff an (Vitalwerte, Schlaf, Aktivität).
+     Es schreibt keine Daten zu Google zurück und gibt keine Daten an Dritte weiter.
+     Details stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+  <footer>
+    <a href="datenschutz.html">Datenschutzerklärung</a> ·
+    Kontakt: <a href="https://github.com/alex992623">github.com/alex992623</a>
+  </footer>
+</main>
+</body>
+</html>
